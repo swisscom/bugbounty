@@ -111,7 +111,6 @@ zabbix.mtf.li
 *.webtiser.ch
 *.webtiser.com
 *.wingo.ch
-https://github.com/swisscom/
 
 # Swisscom Broadcast AG
 *.sbcdc.ch
